@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital art and portrait commissions by Justin Oliver, a Filipino Computer Science student and digital artist.">
+    <title>Justin Oliver — Digital Artist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-transition-overlay" aria-hidden="true">
+        <div class="transition-panel">
+            <img class="transition-watermark-logo" src="https://raw.githubusercontent.com/desembranaoliver-wq/art-portfolio/refs/heads/main/olvrlogowhite.png" alt="" aria-hidden="true" decoding="async" loading="eager">
+            <span class="transition-indicator">— HOME —</span>
+        </div>
+    </div>
+<div class="site-shell">
+    <aside class="sidebar">
+        <a class="brand" href="index.html" aria-label="Justin Oliver home">
+            <img class="brand-logo" src="https://raw.githubusercontent.com/desembranaoliver-wq/art-portfolio/refs/heads/main/olvrlogowhite.png" alt="OLVR artist logo" width="1024" height="896" decoding="async" loading="eager">
+            <span class="brand-note">Digital artist · Illustrator</span>
+        </a>
+        <p class="nav-label">Explore</p>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="active" href="index.html" aria-current="page"><span class="nav-number">01</span> Home</a>
+            <a href="gallery.html"><span class="nav-number">02</span> Gallery</a>
+            <a href="about.html"><span class="nav-number">03</span> About</a>
+            <a href="services.html"><span class="nav-number">04</span> Commissions</a>
+            <a href="contact.html"><span class="nav-number">05</span> Contact</a>
+        </nav>
+        <div class="sidebar-bottom">
+            <p>a little hobby I brought to work.</p>
+            <a href="https://www.instagram.com/mioniarchive" target="_blank" rel="noopener noreferrer">Find me on Instagram ↗</a>
+        </div>
+    </aside>
+
+    <main class="main-panel">
+        <div class="page-wrap home-hero">
+            <section>
+                <p class="eyebrow">A little corner for art</p>
+                <h1 class="page-heading">Portraits made with feeling. ♡</h1>
+                <p class="page-lead">Hi, I'm Oliver — a Filipino Computer Science student who loves creating digital art using just my phone and my fingers. I mostly draw portraits, capturing emotion, character, and little details through simple, expressive strokes.</p>
+                <div class="hero-actions">
+                    <a class="button-link" href="gallery.html">Explore the gallery ↗</a>
+                    <a class="button-link secondary" href="services.html">View commissions</a>
+                </div>
+                <p class="home-caption">Creativity can thrive anywhere, even with limited tools. (^-^)</p>
+            </section>
+
+            <div class="home-visual" aria-label="Selected digital artworks">
+                <img class="main-art" src="https://raw.githubusercontent.com/desembranaoliver-wq/art-portfolio/refs/heads/main/dilaclear.png" alt="Digital portrait artwork">
+                <img class="art-inset" src="https://raw.githubusercontent.com/desembranaoliver-wq/art-portfolio/refs/heads/main/minaclear.png" alt="Digital portrait artwork">
+                <span class="art-note">drawn on my phone ♡</span>
+            </div>
+        </div>
+        <div class="page-wrap site-footer">© Justin Oliver · Digital art portfolio</div>
+    </main>
+</div>
+    <!-- GSAP core + ScrollTrigger: shared animation engine for the portfolio -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+    <script defer src="animation.js"></script>
+</body>
+</html>
